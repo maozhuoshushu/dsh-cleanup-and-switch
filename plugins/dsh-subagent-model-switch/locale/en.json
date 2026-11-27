@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Subagent model switch",
+    "description": "Change a live subagent's LLM route in place: provider, model, and reasoning effort take effect on its next request without rebuilding the agent or opening a new session.",
+    "detail": "detail/DETAIL.md"
+  }
+}

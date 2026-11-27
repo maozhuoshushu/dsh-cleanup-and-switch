@@ -1,0 +1,14 @@
+# 回合清理闸（dsh-round-sweep）
+# 注册 Host 工具 round_cleanup，并在 agent/turn-stopping 上把关：
+# 本轮用过工具却没检视过产物，就 steer 一条强制检视指令，把回合再推一步。
+# 可调项（都可省略）：
+#   config:
+#     toolName: round_cleanup
+#     maxJunkPerCall: 20
+#     maxSteersPerTurn: 2
+#     skipTurnsWithoutTools: true
+#     protectedDirs: ['.git', 'node_modules', '.agents']
+#     protectedNames: ['AGENTS.md', 'package.json', 'cordis.patch.yml']
+- insert:
+    - id: dsh-round-sweep
+      name: 'dsh-round-sweep'

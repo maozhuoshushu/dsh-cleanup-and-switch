@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Round cleanup gate",
+    "description": "Refuses to let a tool-using turn report back before the agent has inspected what that turn produced and sent the junk to the Windows recycle bin.",
+    "detail": "detail/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "子代理模型热切换",
+    "description": "直接改动已驻留子代理的 LLM 路由（provider / model / reasoning effort），下一次请求即生效，不重建代理、不新开会话。",
+    "detail": "detail/DETAIL.md"
+  }
+}

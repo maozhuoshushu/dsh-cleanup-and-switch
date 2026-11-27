@@ -1,0 +1,11 @@
+# 子代理模型热切换（dsh-subagent-model-switch）
+# 注册 Host 工具 switch_subagent_model 与斜杠命令 /subagent-model：
+# 对已驻留（live）的子代理直接追加一条 model/selection，下一步请求即生效。
+# 想锁死可切范围就往下面 config 里加 allowedModels，例如：
+#   config:
+#     allowedModels:
+#       - { provider: your-provider, model: auto/deepseek-v4.1-flash }
+#       - { provider: your-provider, model: deepseek-v4.1-flash }
+- insert:
+    - id: dsh-subagent-model-switch
+      name: 'dsh-subagent-model-switch'

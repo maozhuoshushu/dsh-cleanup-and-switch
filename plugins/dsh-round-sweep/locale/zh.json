@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "回合清理闸",
+    "description": "本轮用过工具的回合，汇报前必须先检视本轮产物，垃圾经审计后进回收站；漏检不允许关轮。",
+    "detail": "detail/DETAIL.md"
+  }
+}
